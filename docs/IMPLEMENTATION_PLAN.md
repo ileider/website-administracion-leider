@@ -118,9 +118,9 @@ Después de suficiente uso real:
 | Decisión | Responsable | Estado |
 |---|---|---|
 | Brief y posicionamiento | Ivan / Administración Leider | pendiente |
-| Historia, servicios y proceso | Administración Leider | pendiente |
+| Historia, servicios y proceso | Carmen / Lucía Leider | pendiente de corrección |
 | Datos legales y matrícula | Administración Leider | pendiente |
-| Identidad visual | a definir | pendiente |
+| Identidad visual | Ivan / Carmen / Lucía | concepto 01 preparado |
 | Copy final | a definir | pendiente |
 | Formulario y privacidad | a definir | pendiente |
 | Dominio y hosting | Ivan / John | pendiente |

@@ -15,8 +15,9 @@ El sitio no debería presentarse como otra administración que promete
 en casi todo el mercado y, sin evidencia, no diferencian.
 
 La v1 debe posicionar a Administración Leider como una administración porteña
-con **más de 25 años de experiencia, criterio profesional y una forma de trabajo
-visible**. El sitio tiene que hacer tres cosas rápido:
+con **más de 35 años de experiencia, criterio profesional y una forma de trabajo
+visible**. Inició su actividad en 1990. El sitio tiene que hacer tres cosas
+rápido:
 
 1. demostrar trayectoria;
 2. explicar qué se gestiona y cómo;
@@ -69,7 +70,7 @@ en v1.
 
 ### Pilares
 
-1. **Trayectoria:** más de 25 años resolviendo la complejidad cotidiana de los
+1. **Trayectoria:** desde 1990 resolviendo la complejidad cotidiana de los
    consorcios.
 2. **Criterio:** priorizar, recomendar y documentar, no sólo reaccionar.
 3. **Claridad:** explicar qué se hizo, qué falta y qué decisión necesita el
@@ -136,7 +137,7 @@ Debe combinar categoría, beneficio y trayectoria sin sonar genérico.
 
 **Apoyo:**
 
-> Más de 25 años acompañando consorcios en Buenos Aires: desde la gestión
+> Desde 1990 acompañamos consorcios en Buenos Aires: desde la gestión
 > cotidiana hasta las decisiones que cuidan el edificio a largo plazo.
 
 El texto es una base de trabajo, no copy aprobado.
@@ -145,7 +146,7 @@ El texto es una base de trabajo, no copy aprobado.
 
 Una franja de 3 o 4 datos verificables. Ejemplos posibles:
 
-- `25+ años de trayectoria`;
+- `Desde 1990` o `Más de 35 años de trayectoria`;
 - `X consorcios administrados`;
 - `X unidades funcionales`;
 - `matrícula RPA N.º X`;
@@ -180,9 +181,11 @@ use.
 
 ### 6. Trayectoria / nosotros
 
-Un relato breve: origen, continuidad, qué aprendió la administración en más de
-25 años y quién responde hoy. En v1 puede funcionar sin retratos, pero necesita
-nombres y roles para evitar una marca sin personas.
+Un relato breve: origen en 1990, continuidad, qué aprendió la administración en
+más de 35 años y quién responde hoy. Carmen Leider y Lucía Leider son las
+referencias humanas disponibles. No es obligatorio incluir retratos en v1, pero
+sí recomiendo nombrarlas con sus roles una vez confirmados: una marca de
+servicios profesionales gana confianza cuando queda claro quién responde.
 
 ### 7. Contacto
 
@@ -211,16 +214,19 @@ oscuro, medianeras, grillas de fachada, planos y numeración de edificios.
 
 ### Sistema recomendado
 
-- **Base:** hueso/piedra cálida, tinta casi negra y gris mineral.
-- **Acento:** terracota u óxido controlado, no rojo institucional saturado.
-- **Secundario opcional:** verde botella apagado.
+- **Base:** hueso/piedra cálida, tinta azul muy oscuro y gris mineral.
+- **Acento principal:** celeste mineral, inspirado en luz y cielo pero con menor
+  saturación que el celeste institucional argentino.
+- **Acento cálido:** terracota u óxido en dosis pequeñas para evitar una marca
+  enteramente fría.
 - Mucho espacio, grilla editorial y líneas finas como recurso estructural.
 - Fotografía arquitectónica documental cuando exista material propio; mientras
   tanto, tipografía, números y composiciones abstractas deben sostener el sitio.
 - Movimiento mínimo y funcional; nada de parallax decorativo.
 
-La paleta preliminar del scaffold (`#f2eee6`, `#1d2b27`, `#b65c42`) ya está
-bien orientada y puede evolucionar sin descartarse.
+La dirección propuesta parte de `#F2EEE6` (piedra), `#17283A` (tinta),
+`#8EC5D6` (celeste mineral) y `#B65C42` (terracota). El celeste distingue y
+refresca; la base cálida evita que el sitio parezca una aseguradora o un SaaS.
 
 ### Tipografía
 
@@ -239,9 +245,10 @@ de forma literal.
 
 ### Identidad
 
-El monograma provisional `AL` no debe tratarse como logo definitivo. Antes del
-diseño final hay que confirmar si existe identidad previa o si el proyecto debe
-resolver un logotipo tipográfico mínimo.
+No existe una identidad previa que debamos conservar. La primera dirección de
+logo usa un monograma geométrico `AL` y un wordmark tipográfico; ver
+[`BRAND_DIRECTION.md`](BRAND_DIRECTION.md). Es deliberadamente simple para
+funcionar en web, favicon, documentos y expensas.
 
 ## 8. Estrategia de contenido
 
@@ -261,7 +268,7 @@ resolver un logotipo tipográfico mínimo.
 
 | Mensaje | Evidencia deseable |
 |---|---|
-| 25+ años | año de inicio e historia breve |
+| Desde 1990 | historia breve y continuidad de la administración |
 | Experiencia | cantidad/tipo de consorcios, casos o hitos |
 | Claridad | ejemplo de reporte, portal o forma de rendición |
 | Presencia | equipo, responsable por edificio, visitas o canales |
@@ -347,25 +354,23 @@ No fijar metas numéricas hasta contar con una línea de base.
 
 ### Bloquean contenido final
 
-1. Año exacto de inicio y breve historia de la administración.
-2. Nombre legal/profesional y matrícula RPA vigente.
-3. Nombres, roles y bios breves de las personas que deben aparecer.
-4. Servicios reales incluidos y exclusiones relevantes.
-5. Proceso real de incorporación/traspaso y gestión mensual.
-6. Área geográfica atendida.
-7. Datos públicos: email, teléfono, dirección y horarios.
-8. Canal y reglas para urgencias.
-9. Destino del formulario, responsable de respuesta y plazo realista.
-10. Portal o sistema al que deben acceder los clientes actuales.
+1. Historia breve desde 1990 y continuidad de la administración.
+2. Matrícula RPA vigente y dato legal que debe acompañar a «Administración
+   Leider».
+3. Roles y bios breves de Carmen Leider y Lucía Leider, si decidimos mostrarlas.
+4. Correcciones de Lucía al borrador de servicios.
+5. Correcciones de Lucía al borrador de traspaso y gestión mensual.
+6. Horarios y reglas para urgencias.
+7. Portal o sistema al que deben acceder los clientes actuales.
+8. Plazo realista de respuesta a nuevas consultas.
 
 ### Bloquean identidad/diseño final
 
-1. Logo y archivos existentes, si los hay.
-2. Colores o elementos de marca que deban conservarse.
-3. Decisión sobre crear un logotipo tipográfico mínimo.
-4. Fotografías disponibles de edificios, oficina, detalles o documentos; no
+1. Aprobación o corrección de la dirección de logo propuesta.
+2. Aprobación o corrección de la paleta propuesta.
+3. Fotografías disponibles de edificios, oficina, detalles o documentos; no
    hacen falta retratos para v1.
-5. Preferencias o rechazos visuales adicionales.
+4. Preferencias o rechazos visuales adicionales.
 
 ### Bloquean lanzamiento
 
@@ -384,6 +389,15 @@ No fijar metas numéricas hasta contar con una línea de base.
 - Sin CMS, chatbot, newsletter ni analytics al lanzamiento.
 - Sin portfolio ni retratos hasta una segunda fase.
 - Formulario corto y CTA a una conversación.
+- Email público recomendado: `info@administracionleider.com`.
+- Teléfono público: `+54 11 4901-2016`.
+- Dirección pública: `Rosario 707, C1424CCO, Ciudad Autónoma de Buenos Aires`.
+- El formulario envía a un destinatario privado que nunca se imprime en HTML ni
+  se guarda en el repositorio público.
+- Cobertura comunicada como CABA, con foco actual en Caballito y Villa Crespo y
+  presencia en Almagro, Flores, Boedo, Palermo, Recoleta, Villa Urquiza,
+  Belgrano y Mataderos. La lista se derivó de los 40 edificios del sistema y no
+  publica direcciones individuales.
 
 ## 14. Roadmap
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Composición arquitectónica provisoria</title>
+  <desc id="desc">Grilla abstracta inspirada en una fachada porteña contemporánea</desc>
+  <rect width="1600" height="1000" fill="#F2EEE6"/>
+  <path fill="#E5DED2" d="M0 0h430v1000H0zM1250 0h350v1000h-350z"/>
+  <path fill="#17283A" d="M430 80h820v840H430z"/>
+  <g fill="none" stroke="#8EC5D6" stroke-width="3" opacity=".8">
+    <path d="M512 80v840M594 80v840M676 80v840M758 80v840M840 80v840M922 80v840M1004 80v840M1086 80v840M1168 80v840"/>
+    <path d="M430 200h820M430 320h820M430 440h820M430 560h820M430 680h820M430 800h820"/>
+  </g>
+  <g fill="#F2EEE6">
+    <path d="M470 120h82v50h-82zM634 240h82v50h-82zM798 120h82v50h-82zM962 360h82v50h-82zM1126 240h82v50h-82z"/>
+    <path d="M552 600h82v50h-82zM716 720h82v50h-82zM880 600h82v50h-82zM1044 720h82v50h-82z"/>
+  </g>
+  <g fill="#B65C42">
+    <path d="M470 360h82v50h-82zM880 240h82v50h-82zM1126 600h82v50h-82z"/>
+  </g>
+  <path fill="#8EC5D6" d="M120 735h310v185H120z"/>
+  <path fill="#17283A" d="M1250 80h190v840h-190z" opacity=".12"/>
+  <text x="94" y="190" fill="#17283A" font-family="Montserrat, 'Avenir Next', Arial, sans-serif" font-size="164" font-weight="600" letter-spacing="-8">1990</text>
+  <text x="98" y="235" fill="#69757C" font-family="Montserrat, 'Avenir Next', Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="5">BUENOS AIRES</text>
+</svg>
+

@@ -17,7 +17,7 @@ Las mejores referencias hacen cuatro cosas bien:
 
 En el mercado porteño abundan los mismos atributos: transparencia, confianza,
 atención personalizada, tecnología y 24/7. La oportunidad de Administración
-Leider es unir la trayectoria de 25+ años con una demostración sobria de cómo se
+Leider es unir la trayectoria desde 1990 con una demostración sobria de cómo se
 trabaja. Menos promesas genéricas, más proceso y evidencia.
 
 ## Referencias aportadas
@@ -202,7 +202,7 @@ Todos son importantes, pero ninguno diferencia por sí solo.
 
 ### Oportunidad para Leider
 
-1. **Trayectoria sin nostalgia.** Usar los 25+ años como evidencia de criterio
+1. **Trayectoria sin nostalgia.** Usar los 35+ años como evidencia de criterio
    acumulado.
 2. **Proceso visible.** Mostrar cómo se releva, prioriza, decide, ejecuta y rinde.
 3. **Buenos Aires sin cliché.** Construir identidad con tipografía, grilla,

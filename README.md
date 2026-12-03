@@ -5,8 +5,9 @@ rápida y accesible construida con Astro.
 
 ## Estado
 
-Scaffold técnico inicial. La portada es deliberadamente mínima y permanece con
-`noindex` hasta aprobar identidad, contenidos, contacto, dominio y despliegue.
+Base técnica y primera dirección de marca. La portada muestra el logo SVG, la
+paleta propuesta, el inicio en 1990 y un visual arquitectónico abstracto. Permanece
+con `noindex` hasta aprobar identidad, contenidos, contacto, dominio y despliegue.
 
 ## Stack
 
@@ -46,6 +47,7 @@ docs/              # Decisiones y próximos pasos
 - [Benchmark](docs/BENCHMARK.md)
 - [Plan de contenido](docs/CONTENT_PLAN.md)
 - [Cuestionario de contenido](docs/CONTENT_QUESTIONNAIRE.md)
+- [Dirección de marca](docs/BRAND_DIRECTION.md)
 - [Plan de implementación](docs/IMPLEMENTATION_PLAN.md)
 - [Decisiones de base](docs/FOUNDATION.md)
 

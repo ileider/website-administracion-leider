@@ -4,25 +4,46 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
 	title="Administración Leider"
-	description="Sitio web de Administración Leider."
+	description="Administración de consorcios en la Ciudad de Buenos Aires desde 1990."
 >
 	<main>
 		<section class="hero" aria-labelledby="page-title">
-			<div class="brand" aria-label="Administración Leider">
-				<span class="brand-mark" aria-hidden="true">AL</span>
-				<span>Administración Leider</span>
+			<header class="site-header">
+				<img
+					class="logo"
+					src="/brand/administracion-leider-logo.svg"
+					alt="Administración Leider, desde 1990"
+					width="480"
+					height="120"
+				/>
+			</header>
+
+			<div class="hero-grid">
+				<div class="hero-copy">
+					<p class="eyebrow">Administración de consorcios · CABA</p>
+					<h1 id="page-title">Experiencia, criterio y cuentas claras.</h1>
+					<p class="lede">
+						Desde 1990 acompañamos consorcios en Buenos Aires: desde la gestión
+						cotidiana hasta las decisiones que cuidan el edificio a largo plazo.
+					</p>
+					<p class="status">Estamos preparando nuestro nuevo sitio.</p>
+				</div>
+
+				<figure class="hero-visual">
+					<img
+						src="/images/facade-placeholder.svg"
+						alt="Composición gráfica inspirada en una fachada porteña"
+						width="1600"
+						height="1000"
+					/>
+				</figure>
 			</div>
 
-			<div class="hero-copy">
-				<p class="eyebrow">Administración de consorcios</p>
-				<h1 id="page-title">Estamos preparando nuestro nuevo sitio.</h1>
-				<p class="lede">
-					Muy pronto vas a encontrar acá información clara sobre nuestros servicios y
-					canales de contacto.
-				</p>
-			</div>
-
-			<p class="location">Buenos Aires, Argentina</p>
+			<footer class="contact-strip">
+				<a href="tel:+541149012016">+54 11 4901-2016</a>
+				<a href="mailto:info@administracionleider.com">info@administracionleider.com</a>
+				<address>Rosario 707 · C1424CCO · CABA</address>
+			</footer>
 		</section>
 	</main>
 </BaseLayout>

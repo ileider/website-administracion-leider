@@ -19,12 +19,12 @@ validación operativa.
 
 **Administramos edificios con experiencia, criterio y cuentas claras.**
 
-Más de 25 años acompañando consorcios en Buenos Aires: desde la gestión
+Desde 1990 acompañamos consorcios en Buenos Aires: desde la gestión
 cotidiana hasta las decisiones que cuidan el edificio a largo plazo.
 
 ### Alternativa más institucional
 
-**Más de 25 años cuidando la gestión y el patrimonio de cada consorcio.**
+**Desde 1990 cuidamos la gestión y el patrimonio de cada consorcio.**
 
 Administración integral, seguimiento claro y un equipo presente para resolver lo
 cotidiano sin perder de vista lo importante.
@@ -33,70 +33,98 @@ cotidiano sin perder de vista lo importante.
 
 **Que todos sepan qué pasa en el edificio y qué viene después.**
 
-Administración de consorcios en Buenos Aires con más de 25 años de experiencia,
+Administración de consorcios en Buenos Aires con más de 35 años de experiencia,
 cuentas comprensibles y seguimiento de cada decisión.
 
 ## 3. Mapa de contenido
 
 | Sección | Pregunta que responde | Contenido necesario | Estado |
 |---|---|---|---|
-| Hero | ¿Por qué seguir leyendo? | promesa, 25+ años, ubicación, CTA | borrador |
-| Evidencia | ¿Por qué creerlo? | cifras, matrícula, alcance | faltan datos |
-| Servicios | ¿Qué se hacen cargo de gestionar? | 5–6 categorías y detalles | validar |
-| Cómo trabajamos | ¿Qué puedo esperar? | proceso real y cadencia | validar |
-| Trayectoria | ¿Quiénes son? | historia, nombres, roles | faltan datos |
-| Contacto | ¿Cómo empiezo? | canales, formulario, expectativa | faltan datos |
+| Hero | ¿Por qué seguir leyendo? | promesa, desde 1990, ubicación, CTA | borrador |
+| Evidencia | ¿Por qué creerlo? | trayectoria, matrícula, alcance | validar matrícula |
+| Servicios | ¿Qué se hacen cargo de gestionar? | seis categorías y detalles | borrador para Lucía |
+| Cómo trabajamos | ¿Qué puedo esperar? | traspaso y ciclo mensual | borrador para Lucía |
+| Trayectoria | ¿Quiénes son? | historia, Carmen y Lucía, roles | faltan historia/roles |
+| Contacto | ¿Cómo empiezo? | canales, formulario, expectativa | falta horario/SLA |
 
 ## 4. Servicios propuestos
 
-La agrupación evita una lista interminable y refleja patrones del mercado. Debe
-ajustarse a la oferta real.
+La agrupación evita una lista interminable y refleja patrones del benchmark y
+las tareas observadas en los sistemas actuales. Es un borrador v0.1 para que
+Lucía corrija alcance y lenguaje.
 
 ### Administración contable y expensas
 
-Liquidaciones, pagos, control de ingresos y egresos, presupuestos y rendición.
+Liquidación y distribución de expensas, registración de ingresos y egresos,
+programación de pagos, conciliación de cuentas y rendición documentada.
 
 **Confirmar:** sistema utilizado, frecuencia de reportes, cuentas bancarias,
 medios de pago y alcance contable.
 
 ### Mantenimiento, reparaciones y obras
 
-Relevamiento, pedido y comparación de presupuestos, coordinación de proveedores y
-seguimiento hasta el cierre.
+Relevamiento de necesidades, pedido y comparación de presupuestos, coordinación
+de proveedores, seguimiento de trabajos y registro del cierre.
 
 **Confirmar:** inspecciones, cantidad de presupuestos, supervisión, emergencias y
 red de proveedores.
 
 ### Personal y proveedores
 
-Gestión del personal del edificio, liquidaciones/cargas y documentación de
-proveedores.
+Gestión administrativa del personal del edificio, liquidaciones y cargas,
+documentación de proveedores, seguros y vencimientos asociados.
 
 **Confirmar:** qué se hace internamente y qué se deriva a profesionales externos.
 
 ### Asambleas y cumplimiento
 
-Convocatorias, documentación, actas, seguimiento de decisiones y obligaciones
-del consorcio.
+Convocatorias y asambleas, documentación, actas, seguimiento de decisiones,
+seguros, inspecciones y obligaciones del consorcio.
 
 **Confirmar:** rol legal, asistencia, custodia documental y herramientas.
 
 ### Cobranzas y mora
 
-Seguimiento de deuda, comunicación y derivación formal cuando corresponde.
+Seguimiento de deuda, comunicación con las unidades y derivación formal cuando
+corresponde, preservando la trazabilidad de cada gestión.
 
 **Confirmar:** proceso, responsables y límites del servicio.
 
 ### Atención y emergencias
 
-Canales para consultas cotidianas y un circuito claro para situaciones urgentes.
+Canales diferenciados para consultas cotidianas y situaciones urgentes, con
+registro y seguimiento hasta la resolución.
 
 **Confirmar:** horarios, teléfonos, definición de emergencia y cobertura fuera de
 horario.
 
-## 5. Cómo trabajamos
+## 5. Traspaso y forma de trabajo
 
-### Borrador
+### Traspaso propuesto
+
+1. **Primera conversación.** Entender el edificio, el motivo del cambio y las
+   prioridades del consejo.
+2. **Relevamiento.** Solicitar libros, saldos, cuentas bancarias, deuda, contratos,
+   seguros, personal, proveedores, obras y reclamos abiertos.
+3. **Plan de transición.** Definir responsables, accesos, vencimientos críticos y
+   comunicaciones a propietarios/proveedores.
+4. **Primeros 30 días.** Conciliar saldos y obligaciones, ordenar pendientes y
+   presentar un diagnóstico con prioridades.
+5. **Inicio del ciclo regular.** Acordar calendario de expensas, reportes,
+   reuniones, pagos y seguimiento operativo.
+
+### Gestión mensual propuesta
+
+1. **Registrar y controlar.** Ingresos, facturas, comprobantes, novedades de
+   personal y vencimientos.
+2. **Priorizar y decidir.** Separar urgencias, obligaciones y mejoras; elevar al
+   consejo las decisiones que correspondan.
+3. **Gestionar.** Coordinar pagos, proveedores, reparaciones, personal y trámites.
+4. **Seguir.** Mantener responsables, estado y próximo paso de cada tema abierto.
+5. **Rendir y anticipar.** Emitir expensas y reportes, explicar desvíos y preparar
+   el mes siguiente.
+
+### Versión narrativa corta
 
 1. **Relevamos.** Entendemos el edificio, su documentación, sus cuentas y las
    prioridades del consejo.
@@ -109,7 +137,7 @@ horario.
 5. **Rendimos.** Dejamos claro qué se hizo, cómo impactó y cuál es el siguiente
    paso.
 
-### Preguntas para convertirlo en contenido real
+### Correcciones que debe hacer Lucía
 
 - ¿Qué se recibe y revisa durante un traspaso?
 - ¿Hay diagnóstico o plan de primeros 30/60/90 días?
@@ -122,17 +150,16 @@ horario.
 
 ### Estructura narrativa
 
-1. Cuándo y por qué comenzó Administración Leider.
-2. Qué cambió en los edificios y en la regulación durante 25+ años.
+1. Administración Leider comenzó en 1990: falta el origen y el motivo.
+2. Qué cambió en los edificios y en la regulación durante más de 35 años.
 3. Qué se mantuvo: responsabilidad, criterio y conocimiento de cada consorcio.
-4. Quiénes continúan ese trabajo hoy.
+4. Cómo continúan ese trabajo Carmen Leider y Lucía Leider.
 
 ### Insumos
 
-- año de inicio;
 - fundadora/or y contexto;
 - hitos o generaciones;
-- nombres y roles actuales;
+- roles actuales de Carmen y Lucía;
 - formación, matrículas y asociaciones;
 - escala actual que pueda publicarse;
 - una anécdota concreta que represente la forma de trabajar.
@@ -142,8 +169,9 @@ horario.
 Prioridad recomendada:
 
 1. matrícula vigente;
-2. 25+ años con año exacto;
-3. cantidad de consorcios o unidades, si aporta y puede mantenerse;
+2. actividad ininterrumpida desde 1990;
+3. 40 edificios en el sistema actual, si Lucía confirma que el dato puede
+   publicarse y mantenerse;
 4. proceso/portal/reportes;
 5. referencias o testimonios autorizados;
 6. portfolio de edificios sólo con autorización.
@@ -151,6 +179,19 @@ Prioridad recomendada:
 No usar estrellas, premios o logos de asociaciones sin verificación.
 
 ## 8. Contacto
+
+### Datos propuestos
+
+- **Email público:** `info@administracionleider.com`.
+- **Teléfono:** `+54 11 4901-2016`.
+- **Dirección:** Rosario 707, C1424CCO, Ciudad Autónoma de Buenos Aires.
+- **Formulario:** se entrega a un destinatario privado. Esa dirección no se
+  publica, no se incluye en el HTML y no se guarda en el repositorio público.
+
+`info@` es la mejor opción para la dirección institucional visible: es estándar,
+fácil de recordar y no queda atada a una persona. Conviene reservar
+`expensas@administracionleider.com` para el circuito operativo y no crear
+`urgencias@` hasta que exista una guardia que lo monitoree.
 
 ### CTA
 
@@ -191,9 +232,24 @@ No pedir dirección exacta, CUIT ni documentación en el primer contacto.
 
 Publicar respuestas sólo cuando describan el servicio real.
 
-## 10. Activos editoriales a solicitar
+## 10. Cobertura
 
-- Logo editable o confirmación de que no existe.
+El inventario actual contiene 40 edificios en CABA. La concentración principal
+es Caballito (22) y Villa Crespo (5), con presencia adicional en Recoleta,
+Almagro, Flores, Boedo, Palermo, Villa Urquiza, Belgrano y Mataderos.
+
+Para el sitio recomiendo comunicar:
+
+> Administramos consorcios en la Ciudad de Buenos Aires, con una presencia
+> especialmente consolidada en Caballito y Villa Crespo.
+
+No publicar la lista de direcciones ni un mapa de edificios. Los barrios se
+derivaron del inventario interno mediante la API geográfica oficial de la Ciudad
+y deben revisarse cuando cambie la cartera.
+
+## 11. Activos editoriales a solicitar
+
+- Correcciones al logo SVG propuesto.
 - Historia en notas o audio de 20–30 minutos.
 - Listado de servicios actual.
 - Ejemplo anonimizado de liquidación/reporte, si puede mostrarse.
