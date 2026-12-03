@@ -40,9 +40,14 @@ public/            # Assets públicos
 docs/              # Decisiones y próximos pasos
 ```
 
-## Pendiente antes de publicar
+## Documentación
 
-Ver el [brief v1](docs/BRIEF.md) y las [decisiones de base](docs/FOUNDATION.md).
+- [Brief integral](docs/BRIEF.md)
+- [Benchmark](docs/BENCHMARK.md)
+- [Plan de contenido](docs/CONTENT_PLAN.md)
+- [Cuestionario de contenido](docs/CONTENT_QUESTIONNAIRE.md)
+- [Plan de implementación](docs/IMPLEMENTATION_PLAN.md)
+- [Decisiones de base](docs/FOUNDATION.md)
 
 ## Repositorio
 
