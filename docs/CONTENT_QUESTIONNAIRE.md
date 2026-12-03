@@ -14,7 +14,7 @@
 - Email público recomendado: **info@administracionleider.com**.
 - El formulario tiene un destinatario privado que no debe aparecer en el sitio ni
   en el repositorio público.
-- No existe logo actual; se prepara una primera dirección SVG.
+- No existe logo actual; la primera dirección usa sólo tipografía.
 - Los servicios y procesos parten de un borrador basado en benchmark y sistemas,
   para corrección posterior de Lucía.
 
@@ -53,7 +53,7 @@ alcanza para cerrar el copy.
 
 ### Identidad y activos
 
-17. ¿Qué corregirían del logo y la paleta propuestos?
+17. ¿Qué corregirían del wordmark tipográfico y la paleta propuestos?
 18. ¿Hay fotografías propias de oficina, edificios o detalles que puedan usarse
     con autorización?
 19. ¿Hay edificios o documentos que puedan publicarse con permiso?

@@ -5,8 +5,8 @@ rápida y accesible construida con Astro.
 
 ## Estado
 
-Base técnica y primera dirección de marca. La portada muestra el logo SVG, la
-paleta propuesta, el inicio en 1990 y un visual arquitectónico abstracto. Permanece
+Base técnica y primera dirección de marca. La portada muestra un wordmark
+tipográfico, la paleta propuesta, el inicio en 1990 y un visual arquitectónico abstracto. Permanece
 con `noindex` hasta aprobar identidad, contenidos, contacto, dominio y despliegue.
 
 ## Stack

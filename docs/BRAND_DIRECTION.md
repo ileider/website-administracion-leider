@@ -1,31 +1,39 @@
-# Dirección de marca — concepto 01
+# Dirección de marca — wordmark tipográfico
 
-## Idea
+## Decisión actual
 
-**Estructura que se ve.** El sistema toma elementos de una planta y una fachada
-—módulo, borde, ritmo y numeración— sin ilustrar literalmente un edificio. El
-monograma `AL` está construido con formas geométricas sólidas: debe sentirse
-estable, contemporáneo y fácil de reconocer en tamaños pequeños.
+Por ahora la marca se resuelve **sólo con tipografía**. Se descarta el monograma
+geométrico inicial: agregaba un símbolo sin historia ni valor suficiente.
 
-Es una primera dirección para evaluar, no una identidad cerrada.
+El wordmark se compone en HTML/CSS para poder ajustar peso, espaciado y
+proporciones durante el diseño:
 
-## Logo
+- `ADMINISTRACIÓN` en caja alta, pequeño y espaciado;
+- `LEIDER` como nombre dominante;
+- `DESDE 1990` como prueba de trayectoria, no como eslogan.
 
-- [`administracion-leider-logo.svg`](../public/brand/administracion-leider-logo.svg):
-  lockup horizontal para navegación, documentos y presentaciones.
-- [`administracion-leider-mark.svg`](../public/brand/administracion-leider-mark.svg):
-  marca compacta para favicon, avatar y espacios reducidos.
+No se genera todavía un «logo final» separado del sitio. Cuando el tratamiento
+tipográfico quede aprobado, se podrá exportar a SVG con el texto convertido a
+curvas.
 
-El texto permanece como texto SVG para poder ajustar tipografía y espaciado
-durante la exploración. Cuando se apruebe, se convertirá a curvas para que el
-archivo final no dependa de fuentes instaladas.
+## Tipografía
+
+- **Familia:** Montserrat Variable, autoalojada.
+- **Marca:** 560 para `Administración`, 670 para `Leider`.
+- **Títulos:** 550–700.
+- **Texto:** comenzar con 400; probar legibilidad antes de cerrar.
+- **Números/datos:** 600 con cifras tabulares cuando corresponda.
+
+Montserrat aporta una conexión real con Buenos Aires sin recurrir a un símbolo
+turístico. El archivo oficial se conserva en `public/fonts/` con su licencia
+OFL 1.1.
 
 ## Paleta
 
 | Rol | Color | Uso |
 |---|---|---|
 | Piedra | `#F2EEE6` | fondo principal y superficies cálidas |
-| Tinta | `#17283A` | texto, logo y estructura |
+| Tinta | `#17283A` | texto y estructura |
 | Celeste mineral | `#8EC5D6` | acento principal, datos y estados |
 | Terracota | `#B65C42` | llamadas puntuales y contraste cálido |
 | Gris mineral | `#69757C` | texto secundario |
@@ -34,16 +42,6 @@ archivo final no dependa de fuentes instaladas.
 El celeste responde a la intuición de Ivan, pero deliberadamente apagado. Un
 celeste saturado empujaría la marca hacia códigos institucionales o tecnológicos;
 la piedra y la terracota la mantienen humana y porteña.
-
-## Tipografía
-
-- **Marca y títulos:** Montserrat Variable, 500–650.
-- **Texto:** comenzar con Montserrat 400; probar contra una sans de lectura más
-  neutra antes de cerrar.
-- **Números/datos:** Montserrat 600 con cifras tabulares cuando corresponda.
-
-Montserrat aporta una conexión real con Buenos Aires sin recurrir a un símbolo
-turístico. En producción debe autoalojarse.
 
 ## Fotografía
 
@@ -74,9 +72,8 @@ que el sitio intenta construir.
 
 ## Próxima validación visual
 
-1. ¿El monograma se percibe propio o demasiado corporativo?
-2. ¿El celeste mineral tiene suficiente personalidad?
-3. ¿Montserrat funciona para titulares sin volverse genérica?
-4. ¿Se prefiere un wordmark más institucional o más editorial?
-5. ¿Hay una foto propia que pueda probarse contra el placeholder abstracto?
+1. Ajustar proporción y espaciado del wordmark dentro de la portada completa.
+2. Confirmar si el celeste mineral tiene suficiente personalidad.
+3. Validar Montserrat para titulares y texto largo.
+4. Probar una foto propia contra el placeholder abstracto.
 

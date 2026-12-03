@@ -249,7 +249,7 @@ y deben revisarse cuando cambie la cartera.
 
 ## 11. Activos editoriales a solicitar
 
-- Correcciones al logo SVG propuesto.
+- Correcciones al wordmark tipográfico propuesto.
 - Historia en notas o audio de 20–30 minutos.
 - Listado de servicios actual.
 - Ejemplo anonimizado de liquidación/reporte, si puede mostrarse.

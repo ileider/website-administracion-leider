@@ -245,10 +245,10 @@ de forma literal.
 
 ### Identidad
 
-No existe una identidad previa que debamos conservar. La primera dirección de
-logo usa un monograma geométrico `AL` y un wordmark tipográfico; ver
-[`BRAND_DIRECTION.md`](BRAND_DIRECTION.md). Es deliberadamente simple para
-funcionar en web, favicon, documentos y expensas.
+No existe una identidad previa que debamos conservar. La dirección actual usa
+sólo un wordmark tipográfico en Montserrat; se descartó el monograma geométrico
+inicial. Ver [`BRAND_DIRECTION.md`](BRAND_DIRECTION.md). Cuando la composición
+quede aprobada se puede convertir a curvas y exportar como SVG final.
 
 ## 8. Estrategia de contenido
 
@@ -366,7 +366,7 @@ No fijar metas numéricas hasta contar con una línea de base.
 
 ### Bloquean identidad/diseño final
 
-1. Aprobación o corrección de la dirección de logo propuesta.
+1. Aprobación o corrección del wordmark tipográfico.
 2. Aprobación o corrección de la paleta propuesta.
 3. Fotografías disponibles de edificios, oficina, detalles o documentos; no
    hacen falta retratos para v1.
