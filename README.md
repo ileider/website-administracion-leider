@@ -42,7 +42,7 @@ docs/              # Decisiones y próximos pasos
 
 ## Pendiente antes de publicar
 
-Ver [`docs/FOUNDATION.md`](docs/FOUNDATION.md).
+Ver el [brief v1](docs/BRIEF.md) y las [decisiones de base](docs/FOUNDATION.md).
 
 ## Repositorio
 
