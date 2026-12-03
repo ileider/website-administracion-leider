@@ -19,6 +19,9 @@ Sólo cambia el lenguaje visual. La comparación está disponible en
 
 **Ruta:** `/direcciones/institucional/`
 
+**Estado:** dirección elegida el 4 de diciembre de 2026. Las opciones 01 y 03
+se conservan como referencia; no se eliminan.
+
 - Blanco, azul oscuro y celeste.
 - Superficies claras, tarjetas y CTAs redondeados.
 - Lectura más conservadora y familiar para un servicio profesional.
@@ -26,6 +29,19 @@ Sólo cambia el lenguaje visual. La comparación está disponible en
 
 **Riesgo:** puede acercarse al lenguaje genérico de aseguradoras, estudios o
 software si no se cuida la fotografía y el tono.
+
+### Variantes de contenido
+
+La dirección elegida tiene tres páginas comparables. No cambia la estructura ni
+el lenguaje visual:
+
+- **2a — Original:** `/direcciones/institucional/`. Control con el contenido del
+  primer wireframe.
+- **2b — Copy revisado:** `/direcciones/institucional-b/`. Reescritura breve y
+  concreta según `WRITING_STYLE.md`; el formulario pasa a solicitar los datos
+  necesarios para preparar un presupuesto.
+- **2c — Tratamiento formal:** `/direcciones/institucional-c/`. Mantiene la línea
+  revisada y se dirige al lector de usted.
 
 ## 03 — Contemporánea cálida
 
