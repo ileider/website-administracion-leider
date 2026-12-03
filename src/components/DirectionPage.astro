@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/directions.css';
+
+interface Props {
+	variant: 'editorial' | 'institutional' | 'warm';
+	direction: string;
+	description: string;
+}
+
+const { variant, direction, description } = Astro.props;
+
+const services = [
+	['01', 'Expensas y administración contable', 'Liquidación, pagos, control de ingresos y egresos, conciliación y rendición documentada.'],
+	['02', 'Mantenimiento y obras', 'Presupuestos comparados, coordinación de proveedores y seguimiento de cada trabajo hasta el cierre.'],
+	['03', 'Personal y proveedores', 'Novedades, cargas, documentación, seguros y vencimientos asociados a la operación del edificio.'],
+	['04', 'Asambleas y cumplimiento', 'Convocatorias, actas, decisiones, documentación y obligaciones del consorcio.'],
+	['05', 'Cobranzas y mora', 'Seguimiento de deuda, comunicación y derivación formal cuando corresponde.'],
+	['06', 'Atención y emergencias', 'Canales claros para consultas cotidianas y situaciones que requieren respuesta urgente.'],
+];
+
+const steps = [
+	['Relevamos', 'Edificio, documentación, cuentas y prioridades.'],
+	['Ordenamos', 'Urgencias, obligaciones y mejoras posibles.'],
+	['Proponemos', 'Opciones, costos e implicancias para decidir.'],
+	['Gestionamos', 'Responsables, plazos y seguimiento hasta el cierre.'],
+	['Rendimos', 'Qué se hizo, cómo impactó y qué viene después.'],
+];
+---
+
+<BaseLayout
+	title={`${direction} | Administración Leider`}
+	description={`Dirección gráfica ${direction} para Administración Leider.`}
+>
+	<div class:list={['direction-page', `direction-${variant}`]}>
+		<header class="direction-header">
+			<a class="direction-wordmark" href="/direcciones/" aria-label="Volver a las direcciones gráficas">
+				<span>Administración</span>
+				<strong>Leider</strong>
+				<small>Desde 1990</small>
+			</a>
+			<nav aria-label="Navegación principal">
+				<a href="#servicios">Servicios</a>
+				<a href="#metodo">Cómo trabajamos</a>
+				<a href="#contacto">Contacto</a>
+			</nav>
+			<a class="header-cta" href="#contacto">Hablemos</a>
+		</header>
+
+		<main>
+			<section class="direction-hero" aria-labelledby="page-title">
+				<div class="direction-copy">
+					<p class="direction-label">Dirección {direction}</p>
+					<h1 id="page-title">Experiencia, criterio y cuentas claras.</h1>
+					<p class="direction-lede">
+						Desde 1990 acompañamos consorcios en Buenos Aires: desde la gestión cotidiana
+						hasta las decisiones que cuidan el edificio a largo plazo.
+					</p>
+					<div class="hero-actions">
+						<a class="primary-action" href="#contacto">Hablemos de tu consorcio</a>
+						<a class="text-action" href="#servicios">Conocé los servicios</a>
+					</div>
+				</div>
+
+				<div class="direction-art" aria-hidden="true">
+					<div class="art-year">1990</div>
+					<div class="art-grid">
+						<span></span><span></span><span></span><span></span><span></span><span></span>
+						<span></span><span></span><span></span><span></span><span></span><span></span>
+					</div>
+					<div class="art-caption">Buenos Aires · CABA</div>
+				</div>
+			</section>
+
+			<section class="proof-strip" aria-label="Datos principales">
+				<div><strong>35+</strong><span>años de trayectoria</span></div>
+				<div><strong>CABA</strong><span>cobertura actual</span></div>
+				<div><strong>6</strong><span>áreas de gestión</span></div>
+				<p>{description}</p>
+			</section>
+
+			<section class="services-section" id="servicios" aria-labelledby="services-title">
+				<div class="section-heading">
+					<p>Servicios</p>
+					<h2 id="services-title">Todo lo que sostiene al edificio, bajo una gestión clara.</h2>
+					<span>Alcance provisional para revisión de Lucía.</span>
+				</div>
+				<div class="services-grid">
+					{services.map(([number, title, copy]) => (
+						<article class="service-card">
+							<span>{number}</span>
+							<h3>{title}</h3>
+							<p>{copy}</p>
+						</article>
+					))}
+				</div>
+			</section>
+
+			<section class="method-section" id="metodo" aria-labelledby="method-title">
+				<div class="method-intro">
+					<p>Cómo trabajamos</p>
+					<h2 id="method-title">Que siempre quede claro qué pasa y qué viene después.</h2>
+				</div>
+				<ol class="method-list">
+					{steps.map(([title, copy], index) => (
+						<li>
+							<span>{String(index + 1).padStart(2, '0')}</span>
+							<div><h3>{title}</h3><p>{copy}</p></div>
+						</li>
+					))}
+				</ol>
+			</section>
+
+			<section class="contact-section" id="contacto" aria-labelledby="contact-title">
+				<div class="contact-copy">
+					<p>Contacto</p>
+					<h2 id="contact-title">Hablemos de tu consorcio.</h2>
+					<p>Contanos qué necesitan resolver y coordinamos una primera conversación.</p>
+					<address>
+						<a href="tel:+541149012016">+54 11 4901-2016</a>
+						<a href="mailto:info@administracionleider.com">info@administracionleider.com</a>
+						<span>Rosario 707 · C1424CCO · CABA</span>
+					</address>
+				</div>
+				<form class="contact-form" aria-label="Vista previa del formulario">
+					<label>Nombre y apellido<input type="text" name="name" autocomplete="name" /></label>
+					<label>Email<input type="email" name="email" autocomplete="email" /></label>
+					<label class="full-field">¿Qué necesitan resolver?<textarea name="message" rows="4"></textarea></label>
+					<button type="button">Enviar consulta</button>
+					<small>Formulario visual: todavía no envía datos.</small>
+				</form>
+			</section>
+		</main>
+
+		<footer class="direction-footer">
+			<span>Administración Leider · Desde 1990</span>
+			<a href="/direcciones/">Comparar las tres direcciones</a>
+		</footer>
+	</div>
+</BaseLayout>
+

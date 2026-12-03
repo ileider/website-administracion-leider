@@ -142,6 +142,13 @@ h1 {
 	color: var(--terracotta);
 }
 
+.preview-link {
+	width: fit-content;
+	margin-top: 1.25rem;
+	font-size: 0.74rem;
+	font-weight: 650;
+}
+
 .hero-visual {
 	min-height: 36rem;
 	margin: 0;

@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/directions.css';
+
+const directions = [
+	{
+		href: '/direcciones/editorial/',
+		className: 'selector-editorial',
+		index: '01',
+		name: 'Editorial porteña',
+		description: 'Piedra, tinta, celeste mineral y terracota. Grilla arquitectónica, contraste y ritmo editorial.',
+	},
+	{
+		href: '/direcciones/institucional/',
+		className: 'selector-institutional',
+		index: '02',
+		name: 'Institucional luminosa',
+		description: 'Blanco, azul oscuro y celeste. Más conservadora, clara y reconocible como servicio profesional.',
+	},
+	{
+		href: '/direcciones/calida/',
+		className: 'selector-warm',
+		index: '03',
+		name: 'Contemporánea cálida',
+		description: 'Hueso, grafito y óxido. Tipografía expresiva, cercanía y una lectura más boutique.',
+	},
+];
+---
+
+<BaseLayout
+	title="Direcciones gráficas | Administración Leider"
+	description="Tres direcciones gráficas para Administración Leider."
+>
+	<main class="direction-selector">
+		<header>
+			<p>Administración Leider · Exploración visual</p>
+			<h1>Tres direcciones.<br />La misma estructura.</h1>
+			<span>Comparar lenguaje gráfico, no contenido. Todas usan el mismo alcance y wordmark tipográfico.</span>
+		</header>
+		<div class="selector-grid">
+			{directions.map((direction) => (
+				<a class:list={['selector-card', direction.className]} href={direction.href}>
+					<span>{direction.index}</span>
+					<div class="selector-swatch" aria-hidden="true"><i></i><i></i><i></i></div>
+					<h2>{direction.name}</h2>
+					<p>{direction.description}</p>
+					<strong>Ver dirección →</strong>
+				</a>
+			))}
+		</div>
+		<footer><a href="/">Volver a la portada provisional</a></footer>
+	</main>
+</BaseLayout>
+

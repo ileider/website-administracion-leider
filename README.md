@@ -48,6 +48,7 @@ docs/              # Decisiones y próximos pasos
 - [Plan de contenido](docs/CONTENT_PLAN.md)
 - [Cuestionario de contenido](docs/CONTENT_QUESTIONNAIRE.md)
 - [Dirección de marca](docs/BRAND_DIRECTION.md)
+- [Tres direcciones gráficas](docs/VISUAL_DIRECTIONS.md)
 - [Plan de implementación](docs/IMPLEMENTATION_PLAN.md)
 - [Decisiones de base](docs/FOUNDATION.md)
 
